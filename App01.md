@@ -82,8 +82,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Visual Studio not working properly, resorted to using Visual Studio Code.
+2. When inputting incorrect distance, code returns irrational code.
+3. When inputting incorrect units, code returns empty space and continues with code.
+4. Code does not tell the user what units were selected when inputting what unit to convert.
+5. No GUI.
