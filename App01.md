@@ -40,7 +40,7 @@ Only one of the the following features is required to achieve an outstanding app
 ### Activity Diagram
 ![Activity Diagram](https://github.com/tayyibfazal24/CO453-Application-Programming/blob/master/ConsoleAppProject/Images/UML%20Diagram%20App01.png)
 ### Class Diagram
-*https://github.com/tayyibfazal24/CO453-Application-Programming/blob/master/ConsoleAppProject/Images/Class%20Diagram%20App01.png*
+![Activity Diagram](https://github.com/tayyibfazal24/CO453-Application-Programming/blob/master/ConsoleAppProject/Images/Class%20Diagram%20App01.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 
