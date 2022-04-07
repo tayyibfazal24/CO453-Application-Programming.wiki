@@ -29,17 +29,16 @@ The user can:-
 ### UML: Use Case Diagram (16 marks)
 ![UML Diagram](https://github.com/tayyibfazal24/CO453-Application-Programming/blob/master/ConsoleAppProject/Images/UML%20Diagram%20App04.png)
 ### UML: Class Diagram (14 marks)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/tayyibfazal24/CO453-Application-Programming/blob/master/ConsoleAppProject/Images/CLass%20Diagram%20App04.png)
 ## Testing (18 marks)
 *Just add a screen shot of the 9 features listed*
 ### Black Box Testing
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Color can be added to text to discern between different posts
+2. More fleshed out GUI using web version can be used
+3. Visual Studio Code had issues running the terminal while writing the code, would not display any text that could take an input
+4. Could have the author's profile icon next to their posts
+5. Author's name or username could be emboldened to display their username more clearly from the rest of the post
 
